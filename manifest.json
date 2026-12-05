@@ -101,8 +101,8 @@
                 "changelog": "Arcade and DOS virtual controls, Automatic translation, Save Slot Sharing, Quantum Safe Encryption, Game Trailers.",
                 "targetAbi": "10.11.0.0",
                 "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.6.0/JellyEmu_0.9.6.0.zip",
-                "checksum": "efc6310f9390d5ddd9c3127476f9f8a9",
-                "timestamp": "2026-12-05T00:00:00Z",
+                "checksum": "bd609c7c15101dd87fdf996a854a08e0",
+                "timestamp": "2026-12-05T01:00:00Z",
                 "dependencies": [
                     "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
                 ]
