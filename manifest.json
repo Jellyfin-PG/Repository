@@ -97,7 +97,7 @@
         "imageUrl": "https://cdn.jsdelivr.net/gh/Jellyfin-PG/JellyEmu@main/assets/jellyemu.png",
         "versions": [
             {
-                "version": "0.9.6",
+                "version": "0.9.6.0",
                 "changelog": "Arcade and DOS virtual controls, Automatic translation, Save Slot Sharing, Quantum Safe Encryption, Game Trailers.",
                 "targetAbi": "10.11.0.0",
                 "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.6.0/JellyEmu_0.9.6.0.zip",
