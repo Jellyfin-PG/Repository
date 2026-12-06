@@ -97,6 +97,17 @@
         "imageUrl": "https://cdn.jsdelivr.net/gh/Jellyfin-PG/JellyEmu@main/assets/jellyemu.png",
         "versions": [
             {
+                "version": "0.9.7.1",
+                "changelog": "Minor fix for loading wrong emulation platform for love and flash.",
+                "targetAbi": "10.11.0.0",
+                "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.1/JellyEmu_0.9.7.1.zip",
+                "checksum": "210e6b7d87c4cb8a729b0594881fc8fd",
+                "timestamp": "2026-12-05T22:00:00Z",
+                "dependencies": [
+                    "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
+                ]
+            },
+            {
                 "version": "0.9.7.0",
                 "changelog": "Retro achievement support! and a lot of major fixes, some optimization.",
                 "targetAbi": "10.11.0.0",
