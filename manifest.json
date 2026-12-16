@@ -88,12 +88,12 @@
         "imageUrl": "https://cdn.jsdelivr.net/gh/Jellyfin-PG/JellyEmu@main/assets/jellyemu.png",
         "versions": [
             {
-                "version": "0.9.7.11",
-                "changelog": "Fix for click on hover to emulate, for sram download, change for sram save/load for better syncthing.",
+                "version": "0.9.7.12",
+                "changelog": "Fixes for psp, performance improvement for psp/n64 cores, more cores compiled for support with retroarchievements.",
                 "targetAbi": "10.11.0.0",
-                "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.11/JellyEmu_0.9.7.11.zip",
-                "checksum": "a868e67132d9eb8d1de5a8ce1223347c",
-                "timestamp": "2026-12-15T01:00:00Z",
+                "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.12/JellyEmu_0.9.7.12.zip",
+                "checksum": "66db8f88740b7fc2e8339454b6e4eb79",
+                "timestamp": "2026-12-16T01:00:00Z",
                 "dependencies": [
                     "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
                 ]
