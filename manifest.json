@@ -89,7 +89,7 @@
         "versions": [
             {
                 "version": "0.9.7.12",
-                "changelog": "Fixes for psp, performance improvement for psp/n64 cores, more cores compiled for support with retroarchievements.",
+                "changelog": "Fixes for psp save state/sram, performance improvement for psp/n64 cores, more cores compiled for support with retroarchievements.",
                 "targetAbi": "10.11.0.0",
                 "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.12/JellyEmu_0.9.7.12.zip",
                 "checksum": "66db8f88740b7fc2e8339454b6e4eb79",
